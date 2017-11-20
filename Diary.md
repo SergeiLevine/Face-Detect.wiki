@@ -4,7 +4,8 @@ In this diary i will document my progress, meetings with Royi Izhak and represen
 
 ---
 
-## Meeting in the National Library
-### Date: **01.10.17**
-### Time: 09:00 AM 
-### Participants: Royi Izhak, Miriam Allaluf and representative of the National Library
+<h3> Meeting in the National Library </h3>
+
+***Date:*** 01.10.17 <br />
+***Time:*** 09:00 AM <br />
+***Participants:*** Royi Izhak, Miriam Allaluf and representative of the National Library <br />
