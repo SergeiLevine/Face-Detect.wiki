@@ -6,8 +6,18 @@ In this diary i will document my progress, meetings with Royi Izhak and represen
 
 <h3> Meeting in the National Library </h3>
 
-***Date:*** 01.10.17 <br />
-***Time:*** 09:00 AM <br />
-***Participants:*** Royi Izhak, Miriam Allaluf and representative of the National Library <br />
+**Date:** 01.10.17 <br />
+**Time:** 09:00 AM <br />
+**Participants:** Royi Izhak, Miriam Allaluf and representative of the National Library <br />
 
-At this meeting a general direction for this project was discussed. 
+At this meeting a general direction for this project was discussed. The problem is that the National Library has a very big database of historic images, without any tags or any documentation about who or what is presented on each image. The first stage of the solution that Royi Izhak proposed is find all the people that presented on the images and teach the computer with machine learning to recognize individuals on those images.
+
+The cornerstones for the project as of this meeting are:
+
+1. Face detection
+2. Image clustering
+3. Face recognition with machine learning
+
+From my research relevant articles were found that propose a very effective algorithms for clustering images:
+
+* [Face Clustering: Representation and Pairwise Constraints](https://arxiv.org/pdf/1706.05067.pdf)
