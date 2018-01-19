@@ -36,3 +36,24 @@ At this meeting we closed all the corners and made a few corrections to our proj
 
 **Date:** 05.11.17 <br/>
 Finished setting up the environment for the project. Learning how to use OpenCV
+
+---
+
+**Date:** 26.11.17 <br/>
+Implemented face detection using Haar Cascades. Using OpenCV i was able to detect faces on images and cut them out.
+
+---
+
+**Date:** 3.12.17 <br/>
+Im having problems finding eyes on the faces. I need this to align the image for easier machine learning, if an image is slightly leans to a side or a person smiles making their eyes half closed the algorithm ignores the eyes, if i change threshold up or down it ignores the eyes completely or detects peoples mouths as eyes.
+
+---
+
+**Date:** 17.12.17 <br/>
+I started working with OpenFace, its a free and open source face recognition with deep neural networks.
+
+---
+
+
+**Date:** 24.12.17 <br/>
+I have implemented face detection
