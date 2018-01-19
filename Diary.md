@@ -56,4 +56,4 @@ I started working with OpenFace, its a free and open source face recognition wit
 
 
 **Date:** 24.12.17 <br/>
-I have implemented face detection
+I have implemented face recognition algorithm. Using already trained model "shape predictor 68 face landmarks" to detect faces, their eyes and align the faces before cutting them out.
