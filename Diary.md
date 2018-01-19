@@ -15,7 +15,7 @@ At this meeting a general direction for this project was discussed. The problem 
 The cornerstones for the project as of this meeting are:
 
 1. Face detection
-2. Image clustering
+2. Training classifier 
 3. Face recognition with machine learning
 
 From my research relevant articles were found that propose a very effective algorithms for clustering images:
