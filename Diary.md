@@ -56,4 +56,13 @@ I started working with OpenFace, its a free and open source face recognition wit
 
 
 **Date:** 24.12.17 <br/>
-I have implemented face recognition algorithm. Using already trained model "shape predictor 68 face landmarks" to detect faces, their eyes and align the faces before cutting them out.
+I have implemented face recognition algorithm. Using already trained model "shape predictor 68 face landmarks" to detect facial landmarks, aligning the image so the eyes will be placed horizontally and then cutting the face out. The algorithm works only with images that have one face on them if there is more he ignores them.
+
+---
+
+**Date:** 31.12.17 <br/>
+Using a deep neural network to embed each face from the images i have aligned and generating 128 measurements for each face.
+
+---
+
+**Date:** 7.1.18 <br/>
