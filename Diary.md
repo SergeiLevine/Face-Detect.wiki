@@ -66,3 +66,4 @@ Using a deep neural network to embed each face from the images i have aligned an
 ---
 
 **Date:** 7.1.18 <br/>
+Trained a classifier from generated embeddings and ran a first face recognition test successfully 
